@@ -2800,5 +2800,6 @@
  "motivi_degrado": [],
  "avviato_il": "2026-11-28T05:15:57Z",
  "durata_secondi": 18,
- "innesco": "workflow_dispatch"
+ "innesco": "workflow_dispatch",
+ "passata_2_il": "2026-11-28T14:01:32Z"
 }
