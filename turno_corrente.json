@@ -1675,6 +1675,7 @@
    "fiducia_suggerita": 6,
    "flag": [
     "ASSENZE NON ALIMENTATE",
+    "LINE MOVEMENT ↓",
     "ROSA NON AGGIORNATA"
    ],
    "assenze": {
@@ -1728,10 +1729,11 @@
      }
     ]
    },
-   "candidato": true,
+   "candidato": false,
    "esito_candidato": "2",
    "misurabile_clv": true,
-   "stake_provvisorio": 1
+   "stake_provvisorio": 0,
+   "declassato_da": "line movement"
   },
   {
    "fixture_id": 1552836,
@@ -2603,8 +2605,7 @@
  ],
  "candidati": [
   1557477,
-  1575230,
-  1552829
+  1575230
  ],
  "partite_senza_modello": [
   {
@@ -2914,5 +2915,6 @@
  "motivi_degrado": [],
  "avviato_il": "2026-11-29T05:15:57Z",
  "durata_secondi": 17,
- "innesco": "workflow_dispatch"
+ "innesco": "workflow_dispatch",
+ "passata_2_il": "2026-11-29T14:01:24Z"
 }
