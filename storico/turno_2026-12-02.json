@@ -520,6 +520,7 @@
    "fiducia_suggerita": 6,
    "flag": [
     "ASSENZE NON ALIMENTATE",
+    "LINE MOVEMENT ↑",
     "ROSA NON AGGIORNATA"
    ],
    "assenze": {
@@ -1149,5 +1150,6 @@
  "motivi_degrado": [],
  "avviato_il": "2026-12-01T23:50:11Z",
  "durata_secondi": 11,
- "innesco": "schedule"
+ "innesco": "schedule",
+ "passata_2_il": "2026-12-02T11:29:41Z"
 }
