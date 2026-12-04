@@ -1,7 +1,7 @@
 {
  "schema_version": "1.1",
- "generato_il": "2026-12-03T04:59:09Z",
- "giorno_operativo": "2026-12-03",
+ "generato_il": "2026-12-04T05:16:08Z",
+ "giorno_operativo": "2026-12-04",
  "stato": "ok",
  "freschezza": {
   "stagione": {
@@ -10,9 +10,9 @@
    "ok": true
   },
   "football_data": {
-   "ultimo_risultato": "2026-11-30",
-   "giorni_fa": 3,
-   "record": 946,
+   "ultimo_risultato": "2026-12-02",
+   "giorni_fa": 2,
+   "record": 957,
    "partite_senza_risultato": 0,
    "ok": true
   },
@@ -24,16 +24,16 @@
    "ok": true
   },
   "api_football_odds": {
-   "chiamate_ok": 23,
-   "fixture_con_quote": 1,
-   "fixture_totali": 1,
+   "chiamate_ok": 44,
+   "fixture_con_quote": 6,
+   "fixture_totali": 6,
    "ok": true
   },
   "api_football_injuries": {
-   "chiamate_ok": 1,
+   "chiamate_ok": 6,
    "chiamate_fallite": 0,
-   "righe_salvate": 10,
-   "fixture_con_assenze": 1,
+   "righe_salvate": 34,
+   "fixture_con_assenze": 5,
    "usate_dal_modello": false,
    "ok": true
   },
@@ -42,13 +42,13 @@
    "stagione_richiesta": "2526",
    "record": 1170,
    "foto_del": "2026-07-09",
-   "foto_giorni": 147,
+   "foto_giorni": 148,
    "uso": "prior dai valori di rosa della stagione precedente, per scelta: la data della foto non cambia le probabilita' (flag ROSA NON AGGIORNATA sulle partite)",
    "ok": true
   }
  },
  "modello": {
-  "commit": "c311368",
+  "commit": "e058428",
   "logloss_gap_test": 0.0135,
   "w_shrinkage": null,
   "shrinkage": {
@@ -126,27 +126,282 @@
  },
  "partite": [
   {
-   "fixture_id": 1557496,
-   "lega": "Premier League",
+   "fixture_id": 1550218,
+   "lega": "Serie A",
    "pipeline": "xg",
-   "giornata": "Regular Season - 13",
-   "kickoff_locale": "2026-12-03T21:00",
-   "casa": "Tottenham",
-   "ospite": "Fulham",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:45",
+   "casa": "Bologna",
+   "ospite": "Roma",
    "p_modello": {
-    "1": 0.4988,
-    "X": 0.296,
-    "2": 0.2052
+    "1": 0.2165,
+    "X": 0.2565,
+    "2": 0.527
    },
    "p_finale": {
-    "1": 0.4988,
-    "X": 0.296,
-    "2": 0.2052
+    "1": 0.2165,
+    "X": 0.2565,
+    "2": 0.527
    },
    "quota_ingresso_richiesta": {
-    "1": 2.14,
-    "X": 3.76,
-    "2": 5.71
+    "1": 5.37,
+    "X": 4.42,
+    "2": 2.02
+   },
+   "qualita": {
+    "xg_disponibile": true,
+    "xg_stagione_corrente": false,
+    "assenze_alimentate": false,
+    "assenze_elencate": true,
+    "neopromossa": false,
+    "snapshot_rosa_recente": false,
+    "n_match_stagione": 13
+   },
+   "fiducia_suggerita": 6,
+   "flag": [
+    "ASSENZE NON ALIMENTATE",
+    "ROSA NON AGGIORNATA"
+   ],
+   "assenze": {
+    "casa": [
+     {
+      "giocatore": "O. El Azzouzi",
+      "stato": "fuori",
+      "motivo": "Thigh Injury"
+     },
+     {
+      "giocatore": "J. Enem",
+      "stato": "fuori",
+      "motivo": "Achilles Tendon Injury"
+     },
+     {
+      "giocatore": "E. Holm",
+      "stato": "fuori",
+      "motivo": "Thigh Injury"
+     },
+     {
+      "giocatore": "M. Vitik",
+      "stato": "in dubbio",
+      "motivo": "Ankle Injury"
+     }
+    ],
+    "ospite": [
+     {
+      "giocatore": "L. Pellegrini",
+      "stato": "fuori",
+      "motivo": "Thigh Injury"
+     },
+     {
+      "giocatore": "D. Rensch",
+      "stato": "fuori",
+      "motivo": "Muscle Injury"
+     },
+     {
+      "giocatore": "D. S. Vasquez Llach",
+      "stato": "fuori",
+      "motivo": "Inactive"
+     }
+    ]
+   },
+   "candidato": false
+  },
+  {
+   "fixture_id": 1570473,
+   "lega": "Liga",
+   "pipeline": "xg",
+   "giornata": "Regular Season - 15",
+   "kickoff_locale": "2026-12-04T21:00",
+   "casa": "Alaves",
+   "ospite": "Espanol",
+   "p_modello": {
+    "1": 0.4169,
+    "X": 0.301,
+    "2": 0.282
+   },
+   "p_finale": {
+    "1": 0.4169,
+    "X": 0.301,
+    "2": 0.282
+   },
+   "quota_ingresso_richiesta": {
+    "1": 2.59,
+    "X": 3.7,
+    "2": 3.97
+   },
+   "qualita": {
+    "xg_disponibile": true,
+    "xg_stagione_corrente": false,
+    "assenze_alimentate": false,
+    "assenze_elencate": true,
+    "neopromossa": false,
+    "snapshot_rosa_recente": false,
+    "n_match_stagione": 14
+   },
+   "fiducia_suggerita": 6,
+   "flag": [
+    "ASSENZE NON ALIMENTATE",
+    "ROSA NON AGGIORNATA"
+   ],
+   "assenze": {
+    "casa": [
+     {
+      "giocatore": "F. Garces",
+      "stato": "fuori",
+      "motivo": "Knee Injury - ACL"
+     },
+     {
+      "giocatore": "H. Novoa Ramos",
+      "stato": "fuori",
+      "motivo": "Hamstring Injury"
+     },
+     {
+      "giocatore": "M. Rodriguez",
+      "stato": "fuori",
+      "motivo": "Knee Injury - ACL"
+     }
+    ],
+    "ospite": [
+     {
+      "giocatore": "A. Calatrava",
+      "stato": "fuori",
+      "motivo": "Knee Injury - ACL"
+     },
+     {
+      "giocatore": "K. Garcia",
+      "stato": "fuori",
+      "motivo": "Hamstring Injury"
+     },
+     {
+      "giocatore": "U. Gonzalez",
+      "stato": "fuori",
+      "motivo": "Injury"
+     }
+    ]
+   },
+   "candidato": false
+  },
+  {
+   "fixture_id": 1575239,
+   "lega": "Bundesliga",
+   "pipeline": "xg",
+   "giornata": "Regular Season - 12",
+   "kickoff_locale": "2026-12-04T20:30",
+   "casa": "Bayern Munich",
+   "ospite": "Paderborn",
+   "p_modello": {
+    "1": 0.8757,
+    "X": 0.0919,
+    "2": 0.0324
+   },
+   "p_finale": {
+    "1": 0.8757,
+    "X": 0.0919,
+    "2": 0.0324
+   },
+   "quota_ingresso_richiesta": {
+    "1": 1.19,
+    "X": 16.16,
+    "2": null
+   },
+   "qualita": {
+    "xg_disponibile": true,
+    "xg_stagione_corrente": false,
+    "assenze_alimentate": false,
+    "assenze_elencate": true,
+    "neopromossa": true,
+    "snapshot_rosa_recente": false,
+    "n_match_stagione": 11
+   },
+   "fiducia_suggerita": 5,
+   "flag": [
+    "ASSENZE NON ALIMENTATE",
+    "ROSA NON AGGIORNATA"
+   ],
+   "assenze": {
+    "casa": [
+     {
+      "giocatore": "A. Davies",
+      "stato": "fuori",
+      "motivo": "Hamstring Injury"
+     },
+     {
+      "giocatore": "S. Gnabry",
+      "stato": "fuori",
+      "motivo": "Muscle Injury"
+     },
+     {
+      "giocatore": "H. Kane",
+      "stato": "fuori",
+      "motivo": "Ankle Injury"
+     },
+     {
+      "giocatore": "J. Kimmich",
+      "stato": "fuori",
+      "motivo": "Red Card"
+     },
+     {
+      "giocatore": "K. Laimer",
+      "stato": "fuori",
+      "motivo": "Ankle Injury"
+     },
+     {
+      "giocatore": "J. Musiala",
+      "stato": "fuori",
+      "motivo": "Muscle Injury"
+     },
+     {
+      "giocatore": "M. Neuer",
+      "stato": "fuori",
+      "motivo": "Foot Injury"
+     },
+     {
+      "giocatore": "I. Saibari",
+      "stato": "fuori",
+      "motivo": "Ankle Injury"
+     },
+     {
+      "giocatore": "J. Urbig",
+      "stato": "fuori",
+      "motivo": "Head Injury"
+     },
+     {
+      "giocatore": "D. Upamecano",
+      "stato": "in dubbio",
+      "motivo": "Knee Injury"
+     }
+    ],
+    "ospite": [
+     {
+      "giocatore": "T. Gayret",
+      "stato": "fuori",
+      "motivo": "Knee Injury"
+     }
+    ]
+   },
+   "candidato": false
+  },
+  {
+   "fixture_id": 1552844,
+   "lega": "Ligue 1",
+   "pipeline": "xg",
+   "giornata": "Regular Season - 13",
+   "kickoff_locale": "2026-12-04T20:45",
+   "casa": "Toulouse",
+   "ospite": "Paris SG",
+   "p_modello": {
+    "1": 0.1423,
+    "X": 0.2171,
+    "2": 0.6406
+   },
+   "p_finale": {
+    "1": 0.1423,
+    "X": 0.2171,
+    "2": 0.6406
+   },
+   "quota_ingresso_richiesta": {
+    "1": 8.91,
+    "X": 5.35,
+    "2": 1.64
    },
    "qualita": {
     "xg_disponibile": true,
@@ -165,58 +420,144 @@
    "assenze": {
     "casa": [
      {
-      "giocatore": "M. Mudryk",
+      "giocatore": "R. Messali",
       "stato": "fuori",
-      "motivo": "Ankle Injury"
+      "motivo": "Thigh Injury"
      },
      {
-      "giocatore": "W. Odobert",
+      "giocatore": "R. Nicolaisen",
       "stato": "fuori",
-      "motivo": "Knee Injury - ACL"
-     },
-     {
-      "giocatore": "Savio",
-      "stato": "fuori",
-      "motivo": "Muscle Injury"
-     },
-     {
-      "giocatore": "X. Simons",
-      "stato": "fuori",
-      "motivo": "Knee Injury - ACL"
-     },
-     {
-      "giocatore": "M. Tel",
-      "stato": "fuori",
-      "motivo": "Achilles Tendon Injury"
-     },
-     {
-      "giocatore": "J. Maddison",
-      "stato": "in dubbio",
-      "motivo": "Injury"
+      "motivo": "Knee Injury"
      }
     ],
     "ospite": [
      {
-      "giocatore": "J. Andersen",
+      "giocatore": "D. Doue",
       "stato": "fuori",
-      "motivo": "Injury"
+      "motivo": "Knee Injury - ACL"
      },
      {
-      "giocatore": "O. Bobb",
+      "giocatore": "K. Kvaratskhelia",
       "stato": "fuori",
-      "motivo": "Groin Injury"
+      "motivo": "Knee Injury - ACL"
      },
      {
-      "giocatore": "B. Lecomte",
+      "giocatore": "A. Longoni",
       "stato": "fuori",
-      "motivo": "Achilles Tendon Injury"
+      "motivo": "Thigh Injury"
      },
      {
-      "giocatore": "E. Smith Rowe",
+      "giocatore": "F. Ruiz",
       "stato": "fuori",
-      "motivo": "Injury"
+      "motivo": "Thigh Injury"
      }
     ]
+   },
+   "candidato": false
+  },
+  {
+   "fixture_id": 1552250,
+   "lega": "Eredivisie",
+   "pipeline": "ripiego",
+   "giornata": "Regular Season - 15",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Telstar",
+   "ospite": "Groningen",
+   "p_modello": {
+    "1": 0.2458,
+    "X": 0.2293,
+    "2": 0.5248
+   },
+   "p_finale": {
+    "1": 0.2458,
+    "X": 0.2293,
+    "2": 0.5248
+   },
+   "quota_ingresso_richiesta": {
+    "1": 4.64,
+    "X": 5.02,
+    "2": 2.03
+   },
+   "qualita": {
+    "xg_disponibile": false,
+    "xg_stagione_corrente": false,
+    "assenze_alimentate": false,
+    "assenze_elencate": true,
+    "neopromossa": false,
+    "snapshot_rosa_recente": false,
+    "n_match_stagione": 14
+   },
+   "fiducia_suggerita": 5,
+   "flag": [
+    "ASSENZE NON ALIMENTATE"
+   ],
+   "assenze": {
+    "casa": [
+     {
+      "giocatore": "J. Seedorf",
+      "stato": "in dubbio",
+      "motivo": "Inactive"
+     }
+    ],
+    "ospite": [
+     {
+      "giocatore": "T. Hernes",
+      "stato": "fuori",
+      "motivo": "Injury"
+     },
+     {
+      "giocatore": "R. Janse",
+      "stato": "fuori",
+      "motivo": "Knee Injury - ACL"
+     },
+     {
+      "giocatore": "M. Jeng",
+      "stato": "fuori",
+      "motivo": "Leg Injury"
+     }
+    ]
+   },
+   "candidato": false
+  },
+  {
+   "fixture_id": 1575562,
+   "lega": "Liga Portugal",
+   "pipeline": "ripiego",
+   "giornata": "Regular Season - 13",
+   "kickoff_locale": "2026-12-04T21:15",
+   "casa": "Sp Lisbon",
+   "ospite": "Maritimo",
+   "p_modello": {
+    "1": 0.8055,
+    "X": 0.1387,
+    "2": 0.0558
+   },
+   "p_finale": {
+    "1": 0.8055,
+    "X": 0.1387,
+    "2": 0.0558
+   },
+   "quota_ingresso_richiesta": {
+    "1": 1.29,
+    "X": 9.2,
+    "2": 38.76
+   },
+   "qualita": {
+    "xg_disponibile": false,
+    "xg_stagione_corrente": false,
+    "assenze_alimentate": false,
+    "assenze_elencate": true,
+    "neopromossa": true,
+    "snapshot_rosa_recente": false,
+    "n_match_stagione": 11
+   },
+   "fiducia_suggerita": 4,
+   "flag": [
+    "ASSENZE NON ALIMENTATE"
+   ],
+   "assenze": {
+    "casa": [],
+    "ospite": []
    },
    "candidato": false
   }
@@ -224,12 +565,144 @@
  "candidati": [],
  "partite_senza_modello": [
   {
-   "fixture_id": 1603095,
+   "fixture_id": 1563307,
+   "lega": "Championship",
+   "giornata": "Regular Season - 19",
+   "kickoff_locale": "2026-12-04T21:00",
+   "casa": "Sheffield United",
+   "ospite": "West Ham",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1601641,
+   "lega": "Serie B",
+   "giornata": "Regular Season - 15",
+   "kickoff_locale": "2026-12-04T20:30",
+   "casa": "Pisa",
+   "ospite": "Sampdoria",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1576251,
+   "lega": "2. Bundesliga",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T18:30",
+   "casa": "Bielefeld",
+   "ospite": "Dresden",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1576252,
+   "lega": "2. Bundesliga",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T18:30",
+   "casa": "Cottbus",
+   "ospite": "Osnabruck",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1552546,
+   "lega": "Ligue 2",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Montpellier",
+   "ospite": "Nantes",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1552543,
+   "lega": "Ligue 2",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Dijon",
+   "ospite": "Sochaux",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1552542,
+   "lega": "Ligue 2",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Clermont",
+   "ospite": "Metz",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1552545,
+   "lega": "Ligue 2",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Grenoble",
+   "ospite": "Guingamp",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1552541,
+   "lega": "Ligue 2",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Boulogne",
+   "ospite": "Pau FC",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1552540,
+   "lega": "Ligue 2",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T20:00",
+   "casa": "Annecy",
+   "ospite": "Laval",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1584488,
+   "lega": "Süper Lig",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T18:00",
+   "casa": "Galatasaray",
+   "ospite": "Rizespor",
+   "misurabile": "solo 1X2",
+   "flag": [
+    "MODELLO NON DISPONIBILE"
+   ]
+  },
+  {
+   "fixture_id": 1603097,
    "lega": "Saudi Pro League",
    "giornata": "Regular Season - 14",
-   "kickoff_locale": "2026-12-03T15:40",
-   "casa": "Al Shabab",
-   "ospite": "Al-Ettifaq",
+   "kickoff_locale": "2026-12-04T13:40",
+   "casa": "NEOM",
+   "ospite": "Al Kholood",
    "misurabile": "nessuno",
    "flag": [
     "MODELLO NON DISPONIBILE",
@@ -237,12 +710,12 @@
    ]
   },
   {
-   "fixture_id": 1603096,
+   "fixture_id": 1603092,
    "lega": "Saudi Pro League",
    "giornata": "Regular Season - 14",
-   "kickoff_locale": "2026-12-03T15:45",
-   "casa": "Al Taawon",
-   "ospite": "Abha",
+   "kickoff_locale": "2026-12-04T13:55",
+   "casa": "Al Khaleej Saihat",
+   "ospite": "Al-Ittihad FC",
    "misurabile": "nessuno",
    "flag": [
     "MODELLO NON DISPONIBILE",
@@ -250,12 +723,25 @@
    ]
   },
   {
-   "fixture_id": 1603091,
+   "fixture_id": 1603089,
    "lega": "Saudi Pro League",
    "giornata": "Regular Season - 14",
-   "kickoff_locale": "2026-12-03T18:30",
-   "casa": "Al-Hilal Saudi FC",
-   "ospite": "Al Diriyah",
+   "kickoff_locale": "2026-12-04T16:15",
+   "casa": "Al-Ahli Jeddah",
+   "ospite": "Al-Faisaly FC",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1603093,
+   "lega": "Saudi Pro League",
+   "giornata": "Regular Season - 14",
+   "kickoff_locale": "2026-12-04T18:30",
+   "casa": "Al-Nassr",
+   "ospite": "Al-Qadisiyah FC",
    "misurabile": "nessuno",
    "flag": [
     "MODELLO NON DISPONIBILE",
@@ -264,12 +750,12 @@
   }
  ],
  "diagnostica": {
-  "partite_totali": 1,
+  "partite_totali": 6,
   "candidati": 0,
-  "scartati_soglia": 1,
-  "scartati_quota_max": 0,
+  "scartati_soglia": 4,
+  "scartati_quota_max": 1,
   "scartati_dati": 0,
-  "scartati_pipeline": 0,
+  "scartati_pipeline": 1,
   "scartati_fiducia": 0,
   "scartati_stake": 0,
   "escluse_dal_cap": 0,
@@ -280,7 +766,7 @@
   "soglia_revisione": 50,
   "pick_regime_v21_misurate": 3,
   "ultimo_giro_clv": "2026-12-02",
-  "giorni_dall_ultimo_giro": 1,
+  "giorni_dall_ultimo_giro": 2,
   "giro_clv_ok": true,
   "candidati_ultimi_7_giorni": 8,
   "candidati_con_decisione": 8,
@@ -288,7 +774,7 @@
   "ok": true
  },
  "motivi_degrado": [],
- "avviato_il": "2026-12-03T04:59:04Z",
- "durata_secondi": 5,
- "innesco": "schedule"
+ "avviato_il": "2026-12-04T05:16:01Z",
+ "durata_secondi": 7,
+ "innesco": "workflow_dispatch"
 }
