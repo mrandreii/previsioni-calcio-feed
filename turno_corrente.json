@@ -1,8 +1,8 @@
 {
  "schema_version": "1.1",
- "generato_il": "2026-12-08T05:16:08Z",
- "giorno_operativo": "2026-12-08",
- "stato": "ok",
+ "generato_il": "2026-12-09T05:16:08Z",
+ "giorno_operativo": "2026-12-09",
+ "stato": "errore",
  "freschezza": {
   "stagione": {
    "calendario": "2627",
@@ -11,7 +11,7 @@
   },
   "football_data": {
    "ultimo_risultato": "2026-12-07",
-   "giorni_fa": 1,
+   "giorni_fa": 2,
    "record": 1023,
    "partite_senza_risultato": 0,
    "ok": true
@@ -24,16 +24,16 @@
    "ok": true
   },
   "api_football_odds": {
-   "chiamate_ok": 34,
+   "chiamate_ok": 35,
    "fixture_con_quote": 0,
-   "fixture_totali": 0,
-   "ok": true
+   "fixture_totali": 1,
+   "ok": false
   },
   "api_football_injuries": {
-   "chiamate_ok": 0,
+   "chiamate_ok": 1,
    "chiamate_fallite": 0,
-   "righe_salvate": 0,
-   "fixture_con_assenze": 0,
+   "righe_salvate": 5,
+   "fixture_con_assenze": 1,
    "usate_dal_modello": false,
    "ok": true
   },
@@ -42,13 +42,13 @@
    "stagione_richiesta": "2526",
    "record": 1170,
    "foto_del": "2026-07-09",
-   "foto_giorni": 152,
+   "foto_giorni": 153,
    "uso": "prior dai valori di rosa della stagione precedente, per scelta: la data della foto non cambia le probabilita' (flag ROSA NON AGGIORNATA sulle partite)",
    "ok": true
   }
  },
  "modello": {
-  "commit": "c2faf1a",
+  "commit": "eed52f0",
   "logloss_gap_test": 0.0135,
   "w_shrinkage": null,
   "shrinkage": {
@@ -126,299 +126,17 @@
  },
  "partite": [],
  "candidati": [],
- "partite_senza_modello": [
-  {
-   "fixture_id": 1563313,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T20:45",
-   "casa": "Millwall",
-   "ospite": "Sheffield United",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563316,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T20:45",
-   "casa": "West Brom",
-   "ospite": "Cardiff",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563312,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T20:45",
-   "casa": "Blackburn",
-   "ospite": "Norwich",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563314,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T20:45",
-   "casa": "QPR",
-   "ospite": "Wolves",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563315,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T20:45",
-   "casa": "Swansea",
-   "ospite": "Bolton",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563318,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T20:45",
-   "casa": "Wrexham",
-   "ospite": "Charlton",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563317,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "West Ham",
-   "ospite": "Middlesbrough",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1563311,
-   "lega": "Championship",
-   "giornata": "Regular Season - 20",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "Birmingham",
-   "ospite": "Watford",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1601645,
-   "lega": "Serie B",
-   "giornata": "Regular Season - 16",
-   "kickoff_locale": "2026-12-08T12:30",
-   "casa": "Benevento",
-   "ospite": "Padova",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1601646,
-   "lega": "Serie B",
-   "giornata": "Regular Season - 16",
-   "kickoff_locale": "2026-12-08T15:00",
-   "casa": "Carrarese",
-   "ospite": "Pisa",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1601649,
-   "lega": "Serie B",
-   "giornata": "Regular Season - 16",
-   "kickoff_locale": "2026-12-08T15:00",
-   "casa": "Vicenza",
-   "ospite": "Mantova",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1601644,
-   "lega": "Serie B",
-   "giornata": "Regular Season - 16",
-   "kickoff_locale": "2026-12-08T17:15",
-   "casa": "Ascoli",
-   "ospite": "Juve Stabia",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1601651,
-   "lega": "Serie B",
-   "giornata": "Regular Season - 16",
-   "kickoff_locale": "2026-12-08T19:30",
-   "casa": "Sampdoria",
-   "ospite": "Modena",
-   "misurabile": "solo 1X2",
-   "flag": [
-    "MODELLO NON DISPONIBILE"
-   ]
-  },
-  {
-   "fixture_id": 1635749,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T18:45",
-   "casa": "Villarreal",
-   "ospite": "Sabah FA",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635744,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T18:45",
-   "casa": "Viking",
-   "ospite": "Feyenoord",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635696,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "Manchester United",
-   "ospite": "RB Leipzig",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635618,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "Aston Villa",
-   "ospite": "Paris Saint Germain",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635633,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "Bayern München",
-   "ospite": "Slavia Praha",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635699,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "Napoli",
-   "ospite": "Club Brugge KV",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635615,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "AS Roma",
-   "ospite": "Sporting CP",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635626,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "Barcelona",
-   "ospite": "Manchester City",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  },
-  {
-   "fixture_id": 1635608,
-   "lega": "Champions League",
-   "giornata": "League Stage - 6",
-   "kickoff_locale": "2026-12-08T21:00",
-   "casa": "AEK Athens FC",
-   "ospite": "Galatasaray",
-   "misurabile": "nessuno",
-   "flag": [
-    "MODELLO NON DISPONIBILE",
-    "COMPETIZIONE NON COPERTA"
-   ]
-  }
- ],
+ "partite_senza_modello": [],
  "diagnostica": {
   "partite_totali": 0,
-  "candidati": 0,
-  "scartati_soglia": 0,
-  "scartati_quota_max": 0,
-  "scartati_dati": 0,
-  "scartati_pipeline": 0,
-  "scartati_fiducia": 0,
-  "scartati_stake": 0,
-  "escluse_dal_cap": 0,
-  "sospesi_per_degrado": 0
+  "candidati": 0
  },
  "stato_registro": {
   "pick_di_sistema": 3,
   "soglia_revisione": 50,
   "pick_regime_v21_misurate": 3,
-  "ultimo_giro_clv": "2026-12-02",
-  "giorni_dall_ultimo_giro": 6,
+  "ultimo_giro_clv": "2026-12-08",
+  "giorni_dall_ultimo_giro": 1,
   "giro_clv_ok": true,
   "candidati_ultimi_7_giorni": 5,
   "candidati_con_decisione": 5,
@@ -426,7 +144,8 @@
   "ok": true
  },
  "motivi_degrado": [],
- "avviato_il": "2026-12-08T05:16:00Z",
+ "motivo_errore": "partite in programma ma nessuna con le quote",
+ "avviato_il": "2026-12-09T05:16:00Z",
  "durata_secondi": 8,
  "innesco": "workflow_dispatch"
 }
