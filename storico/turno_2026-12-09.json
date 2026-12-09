@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "generato_il": "2026-12-09T05:16:08Z",
+ "generato_il": "2026-12-09T18:56:38Z",
  "giorno_operativo": "2026-12-09",
  "stato": "errore",
  "freschezza": {
@@ -24,7 +24,7 @@
    "ok": true
   },
   "api_football_odds": {
-   "chiamate_ok": 35,
+   "chiamate_ok": 34,
    "fixture_con_quote": 0,
    "fixture_totali": 1,
    "ok": false
@@ -48,7 +48,7 @@
   }
  },
  "modello": {
-  "commit": "eed52f0",
+  "commit": "94da6ac",
   "logloss_gap_test": 0.0135,
   "w_shrinkage": null,
   "shrinkage": {
@@ -145,7 +145,7 @@
  },
  "motivi_degrado": [],
  "motivo_errore": "partite in programma ma nessuna con le quote",
- "avviato_il": "2026-12-09T05:16:00Z",
+ "avviato_il": "2026-12-09T18:56:30Z",
  "durata_secondi": 8,
- "innesco": "workflow_dispatch"
+ "innesco": "schedule"
 }
