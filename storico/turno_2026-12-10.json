@@ -1,0 +1,666 @@
+{
+ "schema_version": "1.1",
+ "generato_il": "2026-12-10T05:16:04Z",
+ "giorno_operativo": "2026-12-10",
+ "stato": "ok",
+ "freschezza": {
+  "stagione": {
+   "calendario": "2627",
+   "modello": "2627",
+   "ok": true
+  },
+  "football_data": {
+   "ultimo_risultato": "2026-12-07",
+   "giorni_fa": 3,
+   "record": 1024,
+   "partite_senza_risultato": 0,
+   "ok": true
+  },
+  "understat_xg": {
+   "ultima_stagione": "2526",
+   "stagione_richiesta": "2526",
+   "record": 60,
+   "uso": "solo stagioni concluse: la stagione in corso entra nel modello coi gol, non con gli xG",
+   "ok": true
+  },
+  "api_football_odds": {
+   "chiamate_ok": 21,
+   "fixture_con_quote": 0,
+   "fixture_totali": 0,
+   "ok": true
+  },
+  "api_football_injuries": {
+   "chiamate_ok": 0,
+   "chiamate_fallite": 0,
+   "righe_salvate": 0,
+   "fixture_con_assenze": 0,
+   "usate_dal_modello": false,
+   "ok": true
+  },
+  "transfermarkt": {
+   "stagione_valori": "2526",
+   "stagione_richiesta": "2526",
+   "record": 1170,
+   "foto_del": "2026-07-09",
+   "foto_giorni": 154,
+   "uso": "prior dai valori di rosa della stagione precedente, per scelta: la data della foto non cambia le probabilita' (flag ROSA NON AGGIORNATA sulle partite)",
+   "ok": true
+  }
+ },
+ "modello": {
+  "commit": "3a8807d",
+  "logloss_gap_test": 0.0135,
+  "w_shrinkage": null,
+  "shrinkage": {
+   "testato": true,
+   "w_stimato": 0.0,
+   "adottato": false,
+   "motivo": "non batte il mercato fuori campione (analisi_2026_09/shrinkage_report.md)"
+  },
+  "gate_superato": false
+ },
+ "regole": {
+  "versione_regole": "2.2",
+  "in_vigore_dal": "2026-11-27",
+  "decide": "analyst",
+  "ruolo_modello": "pone il veto e sceglie i candidati per la misura del veto; resta in shadow finché gate_superato è false",
+  "ambito_analyst": "tutte le partite del giorno dei campionati con il modello (v2.2); una pick su una partita che non è candidata porta il flag NON CANDIDATO",
+  "coppe_europee": "solo shadow, mai pick di sistema; niente CLV, esito a mano",
+  "criterio": "edge_pp",
+  "sconto_modello": 1.0,
+  "sconto_analyst": 0.97,
+  "soglia_pp": 0.03,
+  "formula_quota_ingresso": "pick ufficiali: 1 / (p_analyst x sconto_analyst - soglia_pp), per eccesso al centesimo. Shadow del modello: 1 / (p_modello x sconto_modello - soglia_pp), stessa regola di arrotondamento.",
+  "nota_quota_ingresso": "quota_ingresso_richiesta dentro ogni partita e' quella del MODELLO in shadow, non quella della pick ufficiale",
+  "quota_max": 3.0,
+  "pipeline_ammesse": [
+   "xg"
+  ],
+  "stake_fisso": 1,
+  "stake_max_pick": 1,
+  "esposizione_max_giorno": 3,
+  "combo_ammesse": false,
+  "mercati_misurabili": [
+   "1X2",
+   "DC",
+   "OU 2.5",
+   "AH linea principale"
+  ],
+  "senza_modello": {
+   "campionati": [
+    "Brasile Serie A",
+    "Argentina Liga Profesional",
+    "Championship",
+    "Serie B",
+    "Segunda División",
+    "2. Bundesliga",
+    "Ligue 2",
+    "Süper Lig",
+    "Scottish Premiership"
+   ],
+   "mercati": [
+    "1X2"
+   ],
+   "sconto_analyst": 0.93,
+   "soglia_pp": 0.05,
+   "quota_max": 3.0,
+   "max_pick_giorno": 2,
+   "flag_obbligatorio": "SENZA VETO DEL MODELLO"
+  },
+  "revisione": {
+   "dopo_pick_misurabili": 50,
+   "conteggio_dal": "2026-10-27",
+   "sotto_meno_1_pp": "si torna alla v2.0: sconto 0,93 e soglia 5 punti",
+   "fra_meno_1_e_piu_1_pp": "inconcludente: altre 50 pick con le stesse regole",
+   "sopra_piu_1_pp": "si tiene la v2.1 e torna lo stake per fasce, coi tetti provvisori di H8 (2/10 e 4/10)"
+  },
+  "tetti_validi_fino_a": "decisione H8 (150 pick di sistema con CLV misurato): mai sopra 2/10 e 4/10 prima",
+  "penalita_rosa_non_recente": false,
+  "nota_fiducia": "fiducia_suggerita e' gia' calcolata con queste regole: non va ricalcolata dai flag. Con penalita_rosa_non_recente false, snapshot_rosa_recente false non toglie punti. Con stake_fisso i flag non riducono lo stake: il veto resta fiducia - 3 < stake.",
+  "significato_pipeline": {
+   "xg": "forze costruite sugli xG Understat delle stagioni concluse, piu' il prior dai valori di rosa; la stagione in corso entra coi gol",
+   "ripiego": "forze dai tiri in porta, senza xG e senza prior (Eredivisie, Portogallo, Belgio)"
+  },
+  "nota_assenze": "l'elenco degli assenti e' per il controllo a mano: il modello non lo usa (assenze_alimentate false)",
+  "modalita": "shadow"
+ },
+ "partite": [],
+ "candidati": [],
+ "partite_senza_modello": [
+  {
+   "fixture_id": 1636297,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Marseille",
+   "ospite": "Celta Vigo",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636323,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Rennes",
+   "ospite": "Dinamo Zagreb",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636221,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "AZ Alkmaar",
+   "ospite": "Sturm Graz",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636271,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Jagiellonia",
+   "ospite": "Crystal Palace",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636214,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Anderlecht",
+   "ospite": "1899 Hoffenheim",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636263,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Hapoel Beer Sheva",
+   "ospite": "Juventus",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636313,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Omonia Nicosia",
+   "ospite": "Celtic",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636216,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Ararat-Armenia",
+   "ospite": "NEC Nijmegen",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636240,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Celje",
+   "ospite": "Olympiakos Piraeus",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636237,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Bournemouth",
+   "ospite": "Plzen",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636292,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Lyon",
+   "ospite": "Union St. Gilloise",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636226,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Bayer Leverkusen",
+   "ospite": "Beşiktaş",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636230,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Benfica",
+   "ospite": "OFI",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636281,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Lech Poznan",
+   "ospite": "Ferencvarosi TC",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636209,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "AC Milan",
+   "ospite": "Sunderland",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636322,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Real Sociedad",
+   "ospite": "Torreense",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636331,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Red Bull Salzburg",
+   "ospite": "Sparta Praha",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636284,
+   "lega": "Europa League",
+   "giornata": "League Stage - 6",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Levski Sofia",
+   "ospite": "Lillestrom",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636433,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T16:30",
+   "casa": "Kairat Almaty",
+   "ospite": "Universitatea Craiova",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636409,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "SC Freiburg",
+   "ospite": "Panathinaikos",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636391,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Brann",
+   "ospite": "SC Braga",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636407,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "FC Copenhagen",
+   "ospite": "FC Lugano",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636417,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Getafe",
+   "ospite": "Inter Club d'Escaldes",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636443,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Lincoln Red Imps FC",
+   "ospite": "FC Midtjylland",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636477,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Trabzonspor",
+   "ospite": "FK Jablonec",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636441,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "KuPS",
+   "ospite": "CSKA Sofia",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636425,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "FC Iberia 1999",
+   "ospite": "FK Crvena Zvezda",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636467,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T18:45",
+   "casa": "Riga",
+   "ospite": "Atalanta",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636394,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Brighton",
+   "ospite": "Monaco",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636422,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Heart Of Midlothian",
+   "ospite": "Borac Banja Luka",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636377,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Aarhus",
+   "ospite": "Twente",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636418,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "HNK Hajduk Split",
+   "ospite": "FC Nordsjaelland",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636470,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "St. Truiden",
+   "ospite": "Ajax",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636472,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "FC Thun",
+   "ospite": "Gent",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636451,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Mjallby AIF",
+   "ospite": "Pafos",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1636403,
+   "lega": "Conference League",
+   "giornata": "League Stage - 5",
+   "kickoff_locale": "2026-12-10T21:00",
+   "casa": "Egnatia Rrogozhinë",
+   "ospite": "Kauno Žalgiris",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1603098,
+   "lega": "Saudi Pro League",
+   "giornata": "Regular Season - 15",
+   "kickoff_locale": "2026-12-10T13:30",
+   "casa": "Abha",
+   "ospite": "Al Riyadh",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1603101,
+   "lega": "Saudi Pro League",
+   "giornata": "Regular Season - 15",
+   "kickoff_locale": "2026-12-10T15:45",
+   "casa": "Al-Faisaly FC",
+   "ospite": "Al Khaleej Saihat",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  },
+  {
+   "fixture_id": 1603099,
+   "lega": "Saudi Pro League",
+   "giornata": "Regular Season - 15",
+   "kickoff_locale": "2026-12-10T18:30",
+   "casa": "Al Diriyah",
+   "ospite": "Al-Fayha",
+   "misurabile": "nessuno",
+   "flag": [
+    "MODELLO NON DISPONIBILE",
+    "COMPETIZIONE NON COPERTA"
+   ]
+  }
+ ],
+ "diagnostica": {
+  "partite_totali": 0,
+  "candidati": 0,
+  "scartati_soglia": 0,
+  "scartati_quota_max": 0,
+  "scartati_dati": 0,
+  "scartati_pipeline": 0,
+  "scartati_fiducia": 0,
+  "scartati_stake": 0,
+  "escluse_dal_cap": 0,
+  "sospesi_per_degrado": 0
+ },
+ "stato_registro": {
+  "pick_di_sistema": 3,
+  "soglia_revisione": 50,
+  "pick_regime_v21_misurate": 3,
+  "ultimo_giro_clv": "2026-12-08",
+  "giorni_dall_ultimo_giro": 2,
+  "giro_clv_ok": true,
+  "candidati_ultimi_7_giorni": 4,
+  "candidati_con_decisione": 4,
+  "decisioni_contate_dal": "2026-11-15",
+  "ok": true
+ },
+ "motivi_degrado": [],
+ "avviato_il": "2026-12-10T05:16:00Z",
+ "durata_secondi": 4,
+ "innesco": "workflow_dispatch"
+}
