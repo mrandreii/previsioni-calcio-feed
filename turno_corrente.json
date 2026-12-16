@@ -1,7 +1,7 @@
 {
  "schema_version": "1.1",
- "generato_il": "2026-12-15T05:16:00Z",
- "giorno_operativo": "2026-12-15",
+ "generato_il": "2026-12-16T01:08:12Z",
+ "giorno_operativo": "2026-12-16",
  "stato": "errore",
  "freschezza": {
   "stagione": {
@@ -11,7 +11,7 @@
   },
   "football_data": {
    "ultimo_risultato": "2026-12-14",
-   "giorni_fa": 1,
+   "giorni_fa": 2,
    "record": 1098,
    "partite_senza_risultato": 0,
    "ok": true
@@ -43,13 +43,13 @@
    "stagione_richiesta": "2526",
    "record": 1170,
    "foto_del": "2026-07-09",
-   "foto_giorni": 159,
+   "foto_giorni": 160,
    "uso": "prior dai valori di rosa della stagione precedente, per scelta: la data della foto non cambia le probabilita' (flag ROSA NON AGGIORNATA sulle partite)",
    "ok": true
   }
  },
  "modello": {
-  "commit": "c2b8a20",
+  "commit": "da0fc26",
   "logloss_gap_test": 0.0135,
   "w_shrinkage": null,
   "shrinkage": {
@@ -137,7 +137,7 @@
   "soglia_revisione": 50,
   "pick_regime_v21_misurate": 3,
   "ultimo_giro_clv": "2026-12-08",
-  "giorni_dall_ultimo_giro": 7,
+  "giorni_dall_ultimo_giro": 8,
   "giro_clv_ok": true,
   "candidati_ultimi_7_giorni": 4,
   "candidati_con_decisione": 1,
@@ -146,7 +146,7 @@
  },
  "motivi_degrado": [],
  "motivo_errore": "plan: Free plans do not have access to this season, try from 2022 to 2024.",
- "avviato_il": "2026-12-15T05:15:59Z",
- "durata_secondi": 1,
- "innesco": "workflow_dispatch"
+ "avviato_il": "2026-12-16T01:08:12Z",
+ "durata_secondi": 0,
+ "innesco": "schedule"
 }
