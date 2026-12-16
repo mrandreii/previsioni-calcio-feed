@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "generato_il": "2026-12-16T01:08:12Z",
+ "generato_il": "2026-12-16T05:16:00Z",
  "giorno_operativo": "2026-12-16",
  "stato": "errore",
  "freschezza": {
@@ -49,7 +49,7 @@
   }
  },
  "modello": {
-  "commit": "da0fc26",
+  "commit": "d214762",
   "logloss_gap_test": 0.0135,
   "w_shrinkage": null,
   "shrinkage": {
@@ -136,8 +136,8 @@
   "pick_di_sistema": 3,
   "soglia_revisione": 50,
   "pick_regime_v21_misurate": 3,
-  "ultimo_giro_clv": "2026-12-08",
-  "giorni_dall_ultimo_giro": 8,
+  "ultimo_giro_clv": "2026-12-16",
+  "giorni_dall_ultimo_giro": 0,
   "giro_clv_ok": true,
   "candidati_ultimi_7_giorni": 4,
   "candidati_con_decisione": 1,
@@ -146,7 +146,7 @@
  },
  "motivi_degrado": [],
  "motivo_errore": "plan: Free plans do not have access to this season, try from 2022 to 2024.",
- "avviato_il": "2026-12-16T01:08:12Z",
+ "avviato_il": "2026-12-16T05:16:00Z",
  "durata_secondi": 0,
- "innesco": "schedule"
+ "innesco": "workflow_dispatch"
 }
