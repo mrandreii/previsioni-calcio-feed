@@ -1,6 +1,6 @@
 {
  "schema_version": "1.1",
- "generato_il": "2027-01-02T05:16:01Z",
+ "generato_il": "2027-01-02T12:11:28Z",
  "giorno_operativo": "2027-01-02",
  "stato": "errore",
  "freschezza": {
@@ -49,7 +49,7 @@
   }
  },
  "modello": {
-  "commit": "8afabd3",
+  "commit": "dc65746",
   "logloss_gap_test": 0.0135,
   "w_shrinkage": null,
   "shrinkage": {
@@ -146,7 +146,7 @@
  },
  "motivi_degrado": [],
  "motivo_errore": "plan: Free plans do not have access to this season, try from 2023 to 2025.",
- "avviato_il": "2027-01-02T05:16:00Z",
+ "avviato_il": "2027-01-02T12:11:28Z",
  "durata_secondi": 0,
- "innesco": "workflow_dispatch"
+ "innesco": "schedule"
 }
